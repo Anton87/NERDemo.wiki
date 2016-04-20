@@ -124,6 +124,6 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
   * Select the file *outputXmi/document.txt.xmi* in the project dir
 
 Then, from the top left window *Analysis Results*
- * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity and select *Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity*
+ * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity and select *Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity* 
 
 
