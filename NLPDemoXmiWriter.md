@@ -345,7 +345,7 @@ for (Sentence sentence : select(jcas, Sentence.class)) {
 }
 ```
 
-This piece of code prints the tokens, lemmas, coarse and fine-grained POSs present in a given sentence
+This piece of code prints the tokens, lemmas, coarse and fine-grained POSs present in a given sentence.
 ```java
 for (Token token : selectCovered(Token.class, sentence)) {
     System.out.printf("  %-16s %-10s %-10s %-10s %n",
@@ -355,6 +355,15 @@ for (Token token : selectCovered(Token.class, sentence)) {
         token.getPos().getPosValue());
     }
 }
+```
+
+This snippet of code print the text and the type of named entities appearing in a given sentence.
+```java
+System.out.printf("%n  -- Named Entities --%n");
+System.out.printf("  %-16s %-10s%n", "ENTITY", "TOKENS");
+for (NamedEntity ne : selectCovered(NamedEntity.class, sentence)) {
+    System.out.printf("  %-16s %-10s%n", ne.getValue(), ne.getCoveredText());
+}                  
 ```
 
 ### Show results in the UIMA CAS Visual Debugger
