@@ -96,8 +96,8 @@ $> ./NERDemoXmiCas.sh data/document.txt outputXmi
 The app performs:
 
 1. text segmentation
- 1.1 sentence splitting
- 1.2 tokenization
+ * 1.1 sentence splitting
+ * 1.2 tokenization
 2. lemmatization
 3. pos tagging
 4. named entity recognition
