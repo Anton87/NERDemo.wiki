@@ -94,6 +94,7 @@ $> ./NERDemoXmiCas.sh data/document.txt outputXmi
 ```
 
 The app performs:
+
 1. text segmentation
  1.1 sentence splitting
  1.2 tokenization
