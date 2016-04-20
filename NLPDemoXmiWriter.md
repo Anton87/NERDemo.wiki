@@ -1,12 +1,13 @@
 # NLPDemoXmiWriter
 
 This is a simple application that reads all the text present in a file and prints:
+
 1. sentences
 2. tokens
 3. POSs
 4. lemmas
 5. named-entities 
-5. constituency-based parse trees.
+6. constituency-based parse trees.
 
 Then, it saves the results to disk in xmi format.
 
