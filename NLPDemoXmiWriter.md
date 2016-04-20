@@ -345,6 +345,18 @@ for (Sentence sentence : select(jcas, Sentence.class)) {
 }
 ```
 
+This piece of code prints the tokens, lemmas, coarse and fine-grained POSs present in a given sentence
+```java
+for (Token token : selectCovered(Token.class, sentence)) {
+    System.out.printf("  %-16s %-10s %-10s %-10s %n",
+        token.getCoveredText(),
+        token.getLemma() != null ? token.getLemma().getValue() : "",
+        token.getPos().getClass().getSimpleName(),
+        token.getPos().getPosValue());
+    }
+}
+```
+
 ### Show results in the UIMA CAS Visual Debugger
 
 To show the results in the UIMA CAS Visual Debugger, type:
