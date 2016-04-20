@@ -119,6 +119,6 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
 ```
 
 * Click on File -> Read Type System File
-  * Select the file **outputXmi/TypeSystem.xml** in the project dir.
+  * Select the file *outputXmi/TypeSystem.xml* in the project dir.
 
 
