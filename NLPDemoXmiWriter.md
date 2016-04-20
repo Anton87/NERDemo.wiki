@@ -357,7 +357,7 @@ for (Token token : selectCovered(Token.class, sentence)) {
 }
 ```
 
-This snippet of code print the text and the type of named entities appearing in a given sentence.
+This snippet of code prints the text and the type of named entities appearing in a given sentence.
 ```java
 System.out.printf("%n  -- Named Entities --%n");
 System.out.printf("  %-16s %-10s%n", "ENTITY", "TOKENS");
