@@ -277,7 +277,7 @@ The JCasIterable constructor takes as input a CollectionReaderDescription and li
 JCasIterable pipeline = new JCasIterable(...)
 ``` 
 
-The functon createReaderDescription takes in input the name of a CollectionReader together with a set of parameters and create a CollectionReader.
+The function createReaderDescription takes in input a CollectionReader class together with a set configuration parameters and instantiate the CollectionReader with the specified class.
 
 The following piece of code instantiates a collectionReader which reads text from an input file.
 
@@ -287,10 +287,48 @@ createReaderDescription(TextReader.class,
     TextReader.PARAM_LANGUAGE, "en")
 ```
 
-The function createEngineDescription takes in input the name of an AnalysisComponent together with a set of parameters and create an AnalysisEngine.
+The function createEngineDescription takes in input an AnalysisComponent class together with a set of configuration parameters and instantiate the AnalysisEngine runninng the specified AnalysisComponent/Annotator class.
 
-The following piece of code create an Coll
+The following piece of code creates an AnalysisEngine from the OpenNLPSegmenter annotator that performs tokenization and sentence boundary detection.
+```java
+createEngineDescription(OpenNlpSegmenter.class)
+```
 
+The following piece of code creates an AnalysisEngine from the LanguageToolLemmatizer annotator that performs lemmatization.
+```java
+createEngineDescription(LanguageToolLemmatizer.class)
+````
+
+The following piece of code creates a list of AnalysisEngines from the OpenNlpNamedFinder annotator that performs named-entity recognition. The name of the model to use (e.g. person, location etc...) is passed as argument to the `PARAM_VARIANT` configuration parameter.
+
+```java
+// instantiate the OpenNlpFinder annotator for recognizing person names
+createEngineDescription(OpenNlpNameFinder.class,
+    OpenNlpNameFinder.PARAM_VARIANT, "person"),	
+
+// instantiate the OpenNlpFinder annotator for recognizing organization names
+createEngineDescription(OpenNlpNameFinder.class,
+    OpenNlpNameFinder.PARAM_VARIANT, "organization"),
+
+// instantiate the OpenNlpFinder annotator for recognizing locaton names
+createEngineDescription(OpenNlpNameFinder.class, 
+    OpenNlpNameFinder.PARAM_VARIANT, "location")
+```
+
+The following piece of code creates an AnalysisEngine from the BerkeleyParser annotator that performs constituency-based parsing. 
+```java
+createEngineDescription(BerkeleyParser.class,
+    BerkeleyParser.PARAM_WRITE_PENN_TREE, true)
+```
+ 
+The following piece instantiate an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format.  	```java
+createEngineDescription(XmiWriter.class,
+     XmiWriter.PARAM_TARGET_LOCATION, outputDir));
+```
+ 
+
+
+```
 
 
 
