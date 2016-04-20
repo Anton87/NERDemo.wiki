@@ -138,7 +138,7 @@ In addition, the application outputs the processing results to the console. The 
 
 ```
 
-The text *==Sentence==* shows the output for a new sentence.
+The text **==Sentence==** shows to the standard output the processing results for a new sentence.
 
 The first column contains the token text.
 
@@ -148,9 +148,9 @@ The third column contains the chunk POS assigned to a given token.
 
 The fourth column contains the POS assigned to a given token.
 
-The named entities appearning in each sentence are listed below the *--Named Entities--* text.
+The named entities appearning in each sentence are listed below the **--Named Entities--** text.
 
-The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/) format for a sentence is reported below the *--PennTree--* text.
+The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/) format for a sentence is reported below the **--PennTree--** text.
 
 
 
