@@ -108,7 +108,6 @@ The result of the processing are written in xmi format in the file *outputXmi/do
 In addition, the application outputs the processing results to the console. The output shold look somthing like this
 
 ```
-
 == Sentence ==
   TOKEN            LEMMA      CPOS       POS        
   Pierre           Pierre     NP         NNP        
@@ -136,7 +135,6 @@ In addition, the application outputs the processing results to the console. The 
 
   -- PennTree --
   (ROOT (S (NP (NP (NNP Pierre) (NNP Vinken)) (, ,) (ADJP (NP (CD 61) (NNS years)) (JJ old)) (, ,)) (VP (MD will) (VP (VB join) (NP (DT the) (NN board)) (PP (IN as) (NP (DT a) (JJ nonexecutive) (NN director))) (NP (NNP Nov.) (CD 29)))) (. .)))
-
 
 ```
 
