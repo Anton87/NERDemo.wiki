@@ -73,7 +73,7 @@ This takes the compiled code and package it in its distributable format, such as
 $> ./NLPDemoXmiCas.sh <src file> <dest dir>
 ```
 
-Look into the NERDemoXmiCas.sh script ot figure out what is happening.
+Look into the NERDemoXmiCas.sh script to figure out what is happening.
 
 The first time you run the app, it will take time since it is downloading JARs and model files.
 
@@ -99,13 +99,13 @@ The app performs:
  * 1.1 sentence splitting
  * 1.2 tokenization
 2. lemmatization
-3. pos tagging
+3. POS tagging
 4. named entity recognition
 5. constituency-based parsing
 
 The result of the processing are written in xmi format in the file *outputXmi/document.txt.xmi*.
 
-In addition, the application outputs the processing results to the console. The output shold look somthing like this
+In addition, the application outputs the processing results to the console. The output should look something like this
 
 ```
 == Sentence ==
@@ -148,7 +148,7 @@ The third column contains the chunk POS assigned to a given token.
 
 The fourth column contains the POS assigned to a given token.
 
-The named entities appearning in each sentence are listed below the **--Named Entities--** text.
+The named entities appearing in each sentence are listed below the **--Named Entities--** text.
 
 The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/) format for a sentence is reported below the **--PennTree--** text.
 
@@ -315,7 +315,7 @@ createEngineDescription(OpenNlpNameFinder.class,
     OpenNlpNameFinder.PARAM_VARIANT, "location")
 ```
 
-The following piece of code creates an AnalysisEngine from the BerkeleyParser annotator that performs constituency-based parsing. It also sets to true the configuration parameter `PARAM_WRITE_PENN_TREE` so that each sentence is annotated with a PennTree annotation containing the whole parse  tree in Penn formast.
+The following piece of code creates an AnalysisEngine from the BerkeleyParser annotator that performs constituency-based parsing. It also sets to true the configuration parameter `PARAM_WRITE_PENN_TREE` so that each sentence is annotated with a PennTree annotation containing the whole parse  tree in Penn format.
 ```java
 createEngineDescription(BerkeleyParser.class,
     BerkeleyParser.PARAM_WRITE_PENN_TREE, true) // add an annotation with parse tree in Penn format
