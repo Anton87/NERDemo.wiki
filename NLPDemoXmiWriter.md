@@ -271,11 +271,25 @@ public class NLPDemoXmiCas
 }
 ```
 
-The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and instantiate a new pipeline.
+The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assemble.
 
 ```
 JCasIterable pipeline = new JCasIterable(...)
 ``` 
+
+The functon createReaderDescription takes in input the name of a CollectionReader together with a set of parameters and create a CollectionReader.
+
+The following piece of code instantiates a collectionReader which reads text from an input file.
+```
+createReaderDescription(TextReader.class,
+    TextReader.PARAM_SOURCE_LOCATION, inputFile, 
+    TextReader.PARAM_LANGUAGE, "en")
+```
+
+The function createEngineDescription takes in input the name of an AnalysisComponent together with a set of parameters and create an AnalysisEngine.
+
+The following piece of code create an Coll
+
 
 
 
