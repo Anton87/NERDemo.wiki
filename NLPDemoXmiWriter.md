@@ -327,18 +327,23 @@ createEngineDescription(XmiWriter.class,
      XmiWriter.PARAM_TARGET_LOCATION, outputDir));
 ```
  
-The code below iterates over all the elements in the pipeline JCasIterable object. Each element in the iterable is a JCas containing a single document. 
+The next snippet of code iterates over all the elements in the pipeline JCasIterable object. Each element in the iterable is a JCas containing a single document. 
 The documents are read by the TextReader collection reader and processed by the annotators OpenNlpSegmenter, LanguageToolLemmatizer, etc...
 In this case the iterable contains only a single JCas corresponding to the text document *data/document.txt* passed as argument to the `TextReader.PARAM_SOURCE_LOCATION` configuration parameter.
  
-```
+```java
 for (JCas jcas : pipeline) {
     ...
 }
 ```
 
+This snippet of code iterates over all the sentences present in the JCas corresponding to a single document.
 
-
+```java
+for (Sentence sentence : select(jcas, Sentence.class)) {
+    ...
+}
+```
 
 ### Show results in the UIMA CAS Visual Debugger
 
