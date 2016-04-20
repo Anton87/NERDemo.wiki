@@ -195,16 +195,6 @@ public class NLPDemoXmiCas
     			createReaderDescription(TextReader.class,
     					TextReader.PARAM_SOURCE_LOCATION, inputFile, 
     					TextReader.PARAM_LANGUAGE, "en"),
-    					
-    			/**
-    			 *	// Read text from a list of files.
-    			 * 
-    			 *  createReaderDescription(TextReader.class,
-    			 *		TextReader.PARAM_SOURCE_LOCATION, "data",
-    			 *		TextReader.PARAM_PATTERNS, new String[]{ "*.txt" }, 
-    			 *		TextReader.PARAM_LANGUAGE, "en"),
-    			 */
-    					
     			/* 
     			 * Perform tokenization and sentence boundary detection 
     			 * using OpenNLP. 
