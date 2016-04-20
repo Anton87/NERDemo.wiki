@@ -138,6 +138,23 @@ In addition, the application outputs the processing results to the console. The 
 
 ```
 
+The text *==Sentence==* shows the output for a new sentence.
+
+The first column contains the token text.
+
+The second column contains the lemma corresponding to a given token.
+
+The third column contains the chunk POS assigned to a given token.
+
+The fourth column contains the POS assigned to a given token.
+
+The named entities appearning in each sentence are listed below the *--Named Entities--* text.
+
+The constituency-based parse tree in Penn format (https://www.cis.upenn.edu/~treebank/)[https://www.cis.upenn.edu/~treebank/] for a sentence is reported below the *--PennTree--* text.
+
+
+
+
 ### Show results in the UIMA CAS Visual Debugger
 
 To show the results in the UIMA CAS Visual Debugger, type:
