@@ -108,6 +108,36 @@ The result of the processing are written in xmi format in the file *outputXmi/do
 In addition, the application outputs the processing results to the console. The output shold look somthing like this
 
 ```
+
+== Sentence ==
+  TOKEN            LEMMA      CPOS       POS        
+  Pierre           Pierre     NP         NNP        
+  Vinken           Vinken     NP         NNP        
+  ,                ,          PUNC       ,          
+  61               61         CARD       CD         
+  years            year       NN         NNS        
+  old              old        ADJ        JJ         
+  ,                ,          PUNC       ,          
+  will             will       V          MD         
+  join             join       V          VB         
+  the              the        ART        DT         
+  board            board      NN         NN         
+  as               as         PP         IN         
+  a                a          ART        DT         
+  nonexecutive     nonexecutive ADJ        JJ         
+  director         director   NN         NN         
+  Nov.             Nov.       NP         NNP        
+  29               29         CARD       CD         
+  .                .          PUNC       .          
+
+  -- Named Entities --
+  ENTITY           TOKENS    
+  person           Pierre Vinken
+
+  -- PennTree --
+  (ROOT (S (NP (NP (NNP Pierre) (NNP Vinken)) (, ,) (ADJP (NP (CD 61) (NNS years)) (JJ old)) (, ,)) (VP (MD will) (VP (VB join) (NP (DT the) (NN board)) (PP (IN as) (NP (DT a) (JJ nonexecutive) (NN director))) (NP (NNP Nov.) (CD 29)))) (. .)))
+
+
 ```
 
 ### Show results in the UIMA CAS Visual Debugger
@@ -125,6 +155,5 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
 
 Then, from the top left window *Analysis Results*
  * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity
- * Select **Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity**
-
+ * Select **Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity** from the menu
 
