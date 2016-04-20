@@ -79,10 +79,30 @@ The first time you run the app, it will take time since it is downloading JARs a
 
 The NLPDemoXmiCas app takes in input two parameters:
  - srcFile -- the path of a file containing many text in English language;
- - destDir -- the name of the output directory where to save the xmi cas
+ - destDir -- the name of the directory where to save the output in xmi format.
 
+The data folder contains a file, *data/document.txt*, which contains the following text:
+```
+Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov. 29.
+...
 
+```
 
+To lunch the app, type:
+```
+$> ./NERDemoXmiCas.sh data/document.txt outputXmi
+```
+
+The app performs:
+1. text segmentation
+ 1.1 sentence splitting
+ 1.2 tokenization
+2. lemmatization
+3. pos tagging
+4. named entity recognition
+5. constituency-based parsing
+
+The result of the processing are written` in CONLL format in the file *output/document.txt.conll*.
 
 
 
