@@ -105,5 +105,9 @@ The app performs:
 
 The result of the processing are written in xmi format in the file *output/document.txt.conll*.
 
+To check the result, type:
 
+```
+$> less outputXmi/document.txt.xmi
+```
 
