@@ -150,7 +150,7 @@ The fourth column contains the POS assigned to a given token.
 
 The named entities appearning in each sentence are listed below the *--Named Entities--* text.
 
-The constituency-based parse tree in Penn format (https://www.cis.upenn.edu/~treebank/)[https://www.cis.upenn.edu/~treebank/] for a sentence is reported below the *--PennTree--* text.
+The constituency-based parse tree in (Penn)[https://www.cis.upenn.edu/~treebank/] format for a sentence is reported below the *--PennTree--* text.
 
 
 
