@@ -271,7 +271,7 @@ public class NLPDemoXmiCas
 }
 ```
 
-The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assemble.
+The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assembles a new pipeline.
 
 ```java
 JCasIterable pipeline = new JCasIterable(...)
@@ -320,15 +320,15 @@ The following piece of code creates an AnalysisEngine from the BerkeleyParser an
 createEngineDescription(BerkeleyParser.class,
     BerkeleyParser.PARAM_WRITE_PENN_TREE, true)
 ```
- 
-The following piece instantiate an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format.  	```java
+
+The following piece of code instantiates an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format.  	
+```java
 createEngineDescription(XmiWriter.class,
      XmiWriter.PARAM_TARGET_LOCATION, outputDir));
 ```
  
 
 
-```
 
 
 
