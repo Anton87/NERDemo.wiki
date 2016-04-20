@@ -153,6 +153,33 @@ The named entities appearning in each sentence are listed below the **--Named En
 The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/) format for a sentence is reported below the **--PennTree--** text.
 
 
+## Code Walk-through
+
+The NLPDemoXmiCas
+
+The NERDemo app performs the following steps:
+
+- Read English text from the file passed in input
+- Perform sentence boundary detection and tokenization
+  using OpenNLP
+- Perform lemmatization using !LanguageTool
+- Perform named-entity recognition using OpenNLP
+  - include models for recognizing person, organization and location
+    names
+- Perform constituency-based parsing using the Berkeley Parser
+- Write the results to disk in xmi format
+- Print the results to the console
+
+```java
+// NLPDemoXmiCas
+
+public class NLPDemoXmiCas
+{
+   ...
+}
+```
+
+
 
 
 ### Show results in the UIMA CAS Visual Debugger
