@@ -119,6 +119,11 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
 ```
 
 * Click on File -> Read Type System File
-  * Select the file *outputXmi/TypeSystem.xml* in the project dir.
+  * Select the file *outputXmi/typesystem.xml* in the project dir
+* Click on File -> Read Xmi CAS File
+  * Select the file *outputXmi/document.txt.xmi* in the project dir
+
+Then, from the top left window *Analysis Results*
+ * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity and select *Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity*
 
 
