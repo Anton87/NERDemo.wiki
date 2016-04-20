@@ -37,7 +37,7 @@ You will need Maven for building this project. Install maven for your operating 
 
 ## Installation
 
-Clone the NLPDemoXmiWriter app from the repository with:
+Clone the NERDemo project repository with:
 
 ```
 $> git clone https://github.com/Anton87/NERDemo NERDemo
@@ -165,7 +165,7 @@ The NLPDemoXmiCas app performs the following steps:
   - include models for recognizing person, organization and location
     names
 - Perform constituency-based parsing using the Berkeley Parser
-- Write the results to disk in xmi format
+- Write the results in xmi format to the output file
 - Print the results to the console
 
 ```java
@@ -270,6 +270,14 @@ public class NLPDemoXmiCas
     }
 }
 ```
+
+The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and instantiate a new pipeline.
+
+```
+JCasIterable pipeline = new JCasIterable(...)
+``` 
+
+
 
 
 ### Show results in the UIMA CAS Visual Debugger

@@ -29,7 +29,7 @@ apt-get install maven).
 
 ## Installation
 
-Clone the NERDemo app from the repository with:
+Clone the NERDemo proect repository with:
 
 ```
 $> git clone https://github.com/Anton87/NERDemo NERDemo
