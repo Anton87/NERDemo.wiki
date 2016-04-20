@@ -315,10 +315,10 @@ createEngineDescription(OpenNlpNameFinder.class,
     OpenNlpNameFinder.PARAM_VARIANT, "location")
 ```
 
-The following piece of code creates an AnalysisEngine from the BerkeleyParser annotator that performs constituency-based parsing. 
+The following piece of code creates an AnalysisEngine from the BerkeleyParser annotator that performs constituency-based parsing. It also sets to true the configuration parameter `PARAM_WRITE_PENN_TREE` so that each sentence is annotated with a PennTree annotation containing the whole parse  tree in Penn formast.
 ```java
 createEngineDescription(BerkeleyParser.class,
-    BerkeleyParser.PARAM_WRITE_PENN_TREE, true)
+    BerkeleyParser.PARAM_WRITE_PENN_TREE, true) // add an annotation with parse tree in Penn format
 ```
 
 The following piece of code instantiates an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format. The path of the directory where to save the results is passed as argument to the configuration parameter `PARAM_TARGET_LOCATION`.
