@@ -357,13 +357,20 @@ for (Token token : selectCovered(Token.class, sentence)) {
 }
 ```
 
-This snippet of code prints informatin about the named-entities appearing in a given sentence.
+This snippet of code prints information about the named-entities appearing in a given sentence.
 ```java
 System.out.printf("%n  -- Named Entities --%n");
 System.out.printf("  %-16s %-10s%n", "ENTITY", "TOKENS");
 for (NamedEntity ne : selectCovered(NamedEntity.class, sentence)) {
     System.out.printf("  %-16s %-10s%n", ne.getValue(), ne.getCoveredText());
-}                  
+}                 
+```
+
+The last snippet of code prints the constituency-based parse tree of a sentence in Penn format.
+```java
+System.out.printf("%n  -- PennTree --%n");
+List<PennTree> trees = new ArrayList<PennTree>(selectCovered(PennTree.class, sentence));
+System.out.printf("  %s%n%n", trees.get(0).getPennTree());
 ```
 
 
