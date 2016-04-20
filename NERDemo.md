@@ -138,7 +138,7 @@ The NERDemo app performs the following steps:
 - Perform sentence boundary detection and tokenization
   using OpenNLP
 - Perform lemmatization using !LanguageTool
-- Perform Named Entity Recognition using OpenNLP
+- Perform named-entity recognition using OpenNLP
   - include models for recognizing person, organization and location
     names
 - Write the results to disk in CONLL format
