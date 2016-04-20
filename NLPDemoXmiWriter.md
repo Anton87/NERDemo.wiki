@@ -40,7 +40,7 @@ You will need Maven for building this project. Install maven for your operating 
 Clone the NLPDemoXmiWriter app from the repository with:
 
 ```
-$> git clone https://github.com/Anton87/NERDemoXmiWriter NERDemoXmiWriter
+$> git clone https://github.com/Anton87/NERDemo NERDemo
 ```
 
 Go to the project main directory and type:
@@ -88,7 +88,7 @@ Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov.
 
 ```
 
-To lunch the app, type:
+To launch the app, type:
 ```
 $> ./NERDemoXmiCas.sh data/document.txt outputXmi
 ```
@@ -155,9 +155,7 @@ The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/
 
 ## Code Walk-through
 
-The NLPDemoXmiCas
-
-The NERDemo app performs the following steps:
+The NLPDemoXmiCas app performs the following steps:
 
 - Read English text from the file passed in input
 - Perform sentence boundary detection and tokenization
@@ -175,11 +173,110 @@ The NERDemo app performs the following steps:
 
 public class NLPDemoXmiCas
 {
-   ...
+    public static void main( String[] args ) throws Exception {
+    	
+    	// get input text file 
+    	String inputFile = args[0];
+    	
+    	// get output directory
+    	String outputDir = args[1];  
+    	    	
+    	// Assemble pipeline:
+    	// JCasIterable implements iteration over the documents of
+    	// a collection.
+    	// Each element in the iterable is a JCas containing a single document.
+    	// The documents are read  by the TextReader and processed by the 
+    	// Analysis engines.    	
+    	JCasIterable pipeline = new JCasIterable(
+    			
+    			/*
+    			 * Read text from the file passed in input. 
+    			 */
+    			createReaderDescription(TextReader.class,
+    					TextReader.PARAM_SOURCE_LOCATION, inputFile, 
+    					TextReader.PARAM_LANGUAGE, "en"),
+    					
+    			/**
+    			 *	// Read text from a list of files.
+    			 * 
+    			 *  createReaderDescription(TextReader.class,
+    			 *		TextReader.PARAM_SOURCE_LOCATION, "data",
+    			 *		TextReader.PARAM_PATTERNS, new String[]{ "*.txt" }, 
+    			 *		TextReader.PARAM_LANGUAGE, "en"),
+    			 */
+    					
+    			/* 
+    			 * Perform tokenization and sentence boundary detection 
+    			 * using OpenNLP. 
+    			 */
+    			createEngineDescription(OpenNlpSegmenter.class),
+    			
+    			/*
+    			 * Perform lemmatization using !LanguageTool. 
+    			 */
+    	        createEngineDescription(LanguageToolLemmatizer.class),
+    	        
+    	        /*
+    	         * Perform part-of-speech tagging using OpenNLP.
+    	         */
+    			createEngineDescription(OpenNlpPosTagger.class),
+    	        
+                /*
+                 * Perform named entity recognition using OpenNLP.
+                 */
+                createEngineDescription(OpenNlpNameFinder.class,
+                        OpenNlpNameFinder.PARAM_VARIANT, "person"),
+                createEngineDescription(OpenNlpNameFinder.class,
+                        OpenNlpNameFinder.PARAM_VARIANT, "organization"),
+                createEngineDescription(OpenNlpNameFinder.class, 
+                		OpenNlpNameFinder.PARAM_VARIANT, "location"),
+                	
+                /*
+                 * Perform constituency parsing using Berkeley Parser.
+                 */
+                createEngineDescription(BerkeleyParser.class,
+                		BerkeleyParser.PARAM_WRITE_PENN_TREE, true),
+    	        
+                /*
+                 * Write output in XMI format for inspection in 
+                 * UIMA CAS Visual Debugger.
+                 */
+                createEngineDescription(XmiWriter.class,
+                		XmiWriter.PARAM_TARGET_LOCATION, outputDir));
+                		//XmiWriter.PARAM_TYPE_SYSTEM_FILE, new File(outputDir, "TypeSystem.xml").toString()));
+    	
+    	// Run and show results in console
+        for (JCas jcas : pipeline) {
+            for (Sentence sentence : select(jcas, Sentence.class)) {
+                System.out.printf("%n== Sentence ==%n");
+                System.out.printf("  %-16s %-10s %-10s %-10s %n", "TOKEN", "LEMMA", 
+                		"CPOS", "POS");
+                
+                // Print tokens, lemmas, chunk POSs ad POSs
+                for (Token token : selectCovered(Token.class, sentence)) {
+                    System.out.printf("  %-16s %-10s %-10s %-10s %n",
+                            token.getCoveredText(),
+                            token.getLemma() != null ? token.getLemma().getValue() : "",
+                            token.getPos().getClass().getSimpleName(),
+                            token.getPos().getPosValue());
+                }
+                	
+                // Print named entities 
+                System.out.printf("%n  -- Named Entities --%n");
+                System.out.printf("  %-16s %-10s%n", "ENTITY", "TOKENS");
+                for (NamedEntity ne : selectCovered(NamedEntity.class, sentence)) {
+                    System.out.printf("  %-16s %-10s%n", ne.getValue(), ne.getCoveredText());
+                }                
+               
+                // Print constituency-based parse trees in Penn format
+                System.out.printf("%n  -- PennTree --%n");
+                List<PennTree> trees = new ArrayList<PennTree>(selectCovered(PennTree.class, sentence));
+                System.out.printf("  %s%n%n", trees.get(0).getPennTree());
+            }
+        }
+    }
 }
 ```
-
-
 
 
 ### Show results in the UIMA CAS Visual Debugger
