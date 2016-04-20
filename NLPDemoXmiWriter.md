@@ -279,7 +279,7 @@ JCasIterable pipeline = new JCasIterable(...)
 
 The function createReaderDescription takes in input a CollectionReader class together with a set configuration parameters and instantiate the CollectionReader with the specified class.
 
-The following piece of code instantiates a collectionReader which reads text from an input file.
+The following piece of code instantiates a collectionReader which reads text from an input file. The path of the file to read is passed as argument to the configuration parameter `PARAM_LANGUAGE`.
 
 ```java
 createReaderDescription(TextReader.class,
@@ -321,7 +321,7 @@ createEngineDescription(BerkeleyParser.class,
     BerkeleyParser.PARAM_WRITE_PENN_TREE, true)
 ```
 
-The following piece of code instantiates an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format.  	
+The following piece of code instantiates an AnalysisEngine from the XmiWriter annotator that write the output to file in XMI format. The output directory where to save the results is passed as argument to the configuration parameter `PARAM_TARGET_LOCATION`.
 ```java
 createEngineDescription(XmiWriter.class,
      XmiWriter.PARAM_TARGET_LOCATION, outputDir));
