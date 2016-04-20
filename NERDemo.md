@@ -26,8 +26,6 @@ Add the line to  ~/.bashrc or ~/.bash_profile in order to automatically set the 
 You will need Maven for building this project. Install maven for your operating system (e.g. sudo
 apt-get install maven).  
 
-Follow the instructions contained 
-
 
 ## Installation
 
