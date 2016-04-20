@@ -79,7 +79,7 @@ The first time you run the app, it will take time since it is downloading JARs a
 
 The NLPDemoXmiCas app takes in input two parameters:
  - srcFile -- the path of a file containing many text in English language;
- - destDir -- the name of the directory where to save the output in xmi format.
+ - destDir -- the name of the directory where to save the output in [xmi](https://it.wikipedia.org/wiki/XML_Metadata_Interchange) format.
 
 The data folder contains a file, *data/document.txt*, which contains the following text:
 ```
@@ -103,7 +103,7 @@ The app performs:
 4. named entity recognition
 5. constituency-based parsing
 
-The result of the processing are written` in CONLL format in the file *output/document.txt.conll*.
+The result of the processing are written in xmi format in the file *output/document.txt.conll*.
 
 
 
