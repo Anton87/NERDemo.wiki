@@ -96,7 +96,7 @@ Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov.
 
 To launch the application, type:
 ```
-$> ./NERDemoXmiCas.sh data/document.txt outputXmi
+$> ./NLPDemoXmiCas.sh data/document.txt outputXmi
 ```
 <!---
 The application performs:
