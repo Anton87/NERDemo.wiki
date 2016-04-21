@@ -1,5 +1,7 @@
 # NLPDemoXmiWriter
 
+Project url: **https://github.com/Anton87/NERDemo/wiki/NLPDemoXmiWriter**
+
 Please, write your contact info [here](https://docs.google.com/document/d/1N5cU4ePBWDFS4aToIBQccx_ygce9j-HMoCcb7BTxhAI/edit)
 
 ***
