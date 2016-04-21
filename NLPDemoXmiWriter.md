@@ -411,4 +411,4 @@ If you use Eclipse please install the M2E plugin. Go to Help > Install new softw
 - Select the NERDemo project folder and click on Finish
 
 
-The code in this tutorial was partly based on a the code located at: [https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java](https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java)
+The code in this tutorial was partly based on a the code of (PipelineFullyMixed)[https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java]
