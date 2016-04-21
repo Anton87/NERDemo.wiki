@@ -69,7 +69,7 @@ This compiles the source code of the project.
 Then
 
 ```
-$> mvn -DskipTests dependency:copy-dependencies package
+$> mvn dependency:copy-dependencies package
 ```
 
 This takes the compiled code and package it in its distributable format, such as a JAR.
