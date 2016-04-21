@@ -283,8 +283,7 @@ createReaderDescription(TextReader.class,
     TextReader.PARAM_LANGUAGE, "en")
 ```
 
-The function createEngineDescription takes in input an [AnalysisComponent](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/analysis_component/AnalysisComponent.html)<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiates the AnalysisEngine runninng the code defined in AnalysisComponent class.
-
+The function createEngineDescription takes in input an [AnalysisComponent](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/analysis_component/AnalysisComponent.html)<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiates the AnalysisEngine runninng the code defined in the specified AnalysisComponent class.
 The following piece of code creates an AnalysisEngine from the OpenNLPSegmenter annotator that performs tokenization and sentence boundary detection.
 ```java
 createEngineDescription(OpenNlpSegmenter.class)
