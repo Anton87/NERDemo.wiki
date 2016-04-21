@@ -267,7 +267,7 @@ public class NLPDemoXmiCas
 }
 ```
 
-The JCasIterable constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assembles a new pipeline.
+The [JCasIterable](https://uima.apache.org/d/uimafit-2.1.0/api/org/apache/uima/fit/pipeline/JCasIterable.html#JCasIterable-org.apache.uima.collection.CollectionReaderDescription-org.apache.uima.analysis_engine.AnalysisEngineDescription...-) constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assembles a new pipeline.
 
 ```java
 JCasIterable pipeline = new JCasIterable(...)
