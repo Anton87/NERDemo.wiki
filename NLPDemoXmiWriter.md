@@ -325,7 +325,7 @@ createEngineDescription(XmiWriter.class,
      XmiWriter.PARAM_TARGET_LOCATION, outputDir));
 ```
 
-### 2. Run the pipeline and show results 
+### 2. Running the pipeline and showing results 
  
 The next snippet of code iterates over all the elements in the pipeline JCasIterable object. Each element in the iterable is a JCas containing a single document. 
 The documents are read by the TextReader collection reader and processed by the annotators OpenNlpSegmenter, LanguageToolLemmatizer, etc...
