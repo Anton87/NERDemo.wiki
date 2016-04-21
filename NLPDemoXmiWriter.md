@@ -1,5 +1,9 @@
 # NLPDemoXmiWriter
 
+Please, write your contact info [here](https://docs.google.com/document/d/1N5cU4ePBWDFS4aToIBQccx_ygce9j-HMoCcb7BTxhAI/edit)
+
+***
+
 This is a simple application that reads all the text present in a file and prints to the console:
 
 1. sentences
