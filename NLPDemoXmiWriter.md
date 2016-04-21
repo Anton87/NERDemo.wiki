@@ -70,7 +70,7 @@ $> mvn -DskipTests dependency:copy-dependencies package
 
 This takes the compiled code and package it in its distributable format, such as a JAR.
 
-## Running the NLPDemoXmiCas app
+## Running the NLPDemoXmiCas application
 
 ```
 $> ./NLPDemoXmiCas.sh <src file> <dest dir>
@@ -78,10 +78,10 @@ $> ./NLPDemoXmiCas.sh <src file> <dest dir>
 
 Look into the NERDemoXmiCas.sh script to figure out what is happening.
 
-The first time you run the app, it will take time since it is downloading JARs and model files.
+The first time you run the application, it will take time since it is downloading JARs and model files.
 
-The NLPDemoXmiCas app takes in input two parameters:
- - srcFile -- the path of a file containing many text in English language;
+The NLPDemoXmiCas application takes in input two parameters:
+ - srcFile -- the path of a file contaning text in English language;
  - destDir -- the name of the directory where to save the output in [xmi](https://en.wikipedia.org/wiki/XML_Metadata_Interchange) format.
 
 The data folder contains a file, *data/document.txt*, which contains the following text:
@@ -91,12 +91,12 @@ Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov.
 
 ```
 
-To launch the app, type:
+To launch the application, type:
 ```
 $> ./NERDemoXmiCas.sh data/document.txt outputXmi
 ```
 <!---
-The app performs:
+The application performs:
 
 1. text segmentation
  * 1.1 sentence splitting
@@ -159,7 +159,7 @@ The constituency-based parse tree in [Penn](https://www.cis.upenn.edu/~treebank/
 
 ## Code Walk-through
 
-The NLPDemoXmiCas app performs the following steps:
+The NLPDemoXmiCas application performs the following steps:
 
 - Read English text from the file passed in input
 - Perform sentence boundary detection and tokenization
@@ -274,7 +274,7 @@ The JCasIterable constructor takes as input a CollectionReaderDescription and li
 JCasIterable pipeline = new JCasIterable(...)
 ``` 
 
-The function createReaderDescription takes in input a CollectionReader class together with a set configuration parameters and instantiate the CollectionReader with the specified class.
+The function createReaderDescription takes in input a [CollectionReader](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/collection/CollectionReader.html) class together with a set configuration parameters and instantiate the CollectionReader with the specified class.
 
 The following piece of code instantiates a collectionReader which reads text from an input file. The path of the file to read is passed as argument to the configuration parameter `PARAM_SOURCE_LOCATION`. The language of the text in the file is passed as argument to the `PARAM_LANGUAGE` parameter.
 
