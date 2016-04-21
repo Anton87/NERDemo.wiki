@@ -267,7 +267,7 @@ public class NLPDemoXmiCas
 }
 ```
 
-### Creating a new pipeline
+### 1. Creating a new pipeline
 
 The [JCasIterable](https://uima.apache.org/d/uimafit-2.1.0/api/org/apache/uima/fit/pipeline/JCasIterable.html#JCasIterable-org.apache.uima.collection.CollectionReaderDescription-org.apache.uima.analysis_engine.AnalysisEngineDescription...-) constructor takes as input a CollectionReaderDescription and list of AnalysysEngineDescription and assembles a new pipeline.
 
@@ -325,7 +325,7 @@ createEngineDescription(XmiWriter.class,
      XmiWriter.PARAM_TARGET_LOCATION, outputDir));
 ```
 
-### Run the pipeline and show results 
+### 2. Run the pipeline and show results 
  
 The next snippet of code iterates over all the elements in the pipeline JCasIterable object. Each element in the iterable is a JCas containing a single document. 
 The documents are read by the TextReader collection reader and processed by the annotators OpenNlpSegmenter, LanguageToolLemmatizer, etc...
