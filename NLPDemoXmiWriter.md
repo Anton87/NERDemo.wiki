@@ -185,7 +185,7 @@ public class NLPDemoXmiCas
     	// get output directory
     	String outputDir = args[1];  
     	
-   	// Assemble the pipeline
+    	// Assemble the pipeline
     	JCasIterable pipeline = new JCasIterable(
     			
     			/*
