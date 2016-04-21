@@ -283,7 +283,7 @@ createReaderDescription(TextReader.class,
     TextReader.PARAM_LANGUAGE, "en")
 ```
 
-The function createEngineDescription takes in input an AnalysisComponent<sup>[1](#myfootnote1)</sup> class together with a set of configuration parameters and instantiate the AnalysisEngine runninng the code defined in AnalysisComponent class.
+The function createEngineDescription takes in input an AnalysisComponent<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiate the AnalysisEngine runninng the code defined in AnalysisComponent class.
 
 The following piece of code creates an AnalysisEngine from the OpenNLPSegmenter annotator that performs tokenization and sentence boundary detection.
 ```java
@@ -408,4 +408,4 @@ If you use Eclipse please install the M2E plugin. Go to Help > Install new softw
 ***
 The code in this tutorial was partly based on the code of the [PipelineFullyMixed](https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java) class.
 
-<a name="myfootnote1">1</a>: Annotator
+<a name="myfootnote1">*</a> Annotator
