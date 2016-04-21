@@ -275,7 +275,7 @@ JCasIterable pipeline = new JCasIterable(...)
 
 The function createReaderDescription takes in input a [CollectionReader](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/collection/CollectionReader.html) class together with a set configuration parameters and instantiate the CollectionReader with the specified class. A CollectionReader is used to iterate over the elements of a Collection (e.g. a document, a list of documents, etc..).
 
-The following piece of code instantiates a collectionReader which reads text from a document put file. The path of the file to read is passed as argument to the configuration parameter `PARAM_SOURCE_LOCATION`. The language of the text in the file is passed as argument to the `PARAM_LANGUAGE` parameter.
+The following piece of code instantiates a collectionReader which reads text from a document. The path of the document to read is passed as argument to the configuration parameter `PARAM_SOURCE_LOCATION`. The language of the text in the document is passed as argument to the `PARAM_LANGUAGE` parameter.
 
 ```java
 createReaderDescription(TextReader.class,
@@ -283,7 +283,7 @@ createReaderDescription(TextReader.class,
     TextReader.PARAM_LANGUAGE, "en")
 ```
 
-The function createEngineDescription takes in input an AnalysisComponent<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiate the AnalysisEngine runninng the code defined in AnalysisComponent class.
+The function createEngineDescription takes in input an [AnalysisComponent](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/analysis_component/AnalysisComponent.html)<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiates the AnalysisEngine runninng the code defined in AnalysisComponent class.
 
 The following piece of code creates an AnalysisEngine from the OpenNLPSegmenter annotator that performs tokenization and sentence boundary detection.
 ```java
