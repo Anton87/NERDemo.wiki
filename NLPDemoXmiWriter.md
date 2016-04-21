@@ -325,6 +325,7 @@ createEngineDescription(XmiWriter.class,
  
 The next snippet of code iterates over all the elements in the pipeline JCasIterable object. Each element in the iterable is a JCas containing a single document. 
 The documents are read by the TextReader collection reader and processed by the annotators OpenNlpSegmenter, LanguageToolLemmatizer, etc...
+
 In this case the iterable contains only a single JCas corresponding to the text document *data/document.txt* passed as argument to the `TextReader.PARAM_SOURCE_LOCATION` configuration parameter.
  
 ```java
