@@ -95,7 +95,7 @@ To launch the app, type:
 ```
 $> ./NERDemoXmiCas.sh data/document.txt outputXmi
 ```
-
+<!---
 The app performs:
 
 1. text segmentation
@@ -105,6 +105,7 @@ The app performs:
 3. POS tagging
 4. named entity recognition
 5. constituency-based parsing
+-->
 
 The result of the processing are written in xmi format in the file *outputXmi/document.txt.xmi*.
 
