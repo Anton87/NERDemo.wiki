@@ -1,6 +1,6 @@
 # NLPDemoXmiWriter
 
-This is a simple application that reads all the text present in a file and prints:
+This is a simple application that reads all the text present in a file and prints to the console:
 
 1. sentences
 2. tokens
@@ -9,7 +9,9 @@ This is a simple application that reads all the text present in a file and print
 5. named-entities 
 6. constituency-based parse trees.
 
-Then, it saves the results to disk in xmi format.
+Then, it saves the results to a file in xmi format.
+
+The application uses UIMA and DKPro.
 
 ## Prerequisites
 
