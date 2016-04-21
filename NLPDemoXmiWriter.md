@@ -212,7 +212,7 @@ public class NLPDemoXmiCas
     			createEngineDescription(OpenNlpPosTagger.class),
     	        
                 /*
-                 * Perform named entity recognition using OpenNLP.
+                 * Perform named entity recognition using Penal.
                  */
                 createEngineDescription(OpenNlpNameFinder.class,
                         OpenNlpNameFinder.PARAM_VARIANT, "person"),
@@ -385,7 +385,7 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
 * Click on File -> Read Xmi CAS File
   * Select the file *outputXmi/document.txt.xmi* in the project dir
 
-Let assume that we want to highlight the named-entities appering in the text.
+Let assume that we want to highlight the named-entities appearing in the text.
 From the top left window *Analysis Results*:
  * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity
  * Select **Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity** from the menu
@@ -406,5 +406,5 @@ If you use Eclipse please install the M2E plugin. Go to Help > Install new softw
 - Click on File -> Import -> Maven -> Existing Maven Projects 
 - Select the NERDemo project folder and click on Finish
 
-
+***
 The code in this tutorial was partly based on the code of the [PipelineFullyMixed](https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java) class.
