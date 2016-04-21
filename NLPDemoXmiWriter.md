@@ -390,8 +390,7 @@ java -cp ${UIMA_HOME}/lib/uima-core.jar:${UIMA_HOME}/lib/uima-tools.jar org.apac
   * Select the file *outputXmi/document.txt.xmi* in the project dir
 
 Let assume that we want to highlight the named-entities appering in the text.
-
-Then, from the top left window *Analysis Results*
+From the top left window *Analysis Results*:
  * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity
  * Select **Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity** from the menu
 
