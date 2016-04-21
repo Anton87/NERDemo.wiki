@@ -141,7 +141,7 @@ In addition, the application outputs the processing results to the console. The 
 
 ```
 
-The text **==Sentence==** shows to the standard output the processing results for a new sentence.
+The text **==Sentence==** begins the output for a new sentence.
 
 The first column contains the token text.
 
