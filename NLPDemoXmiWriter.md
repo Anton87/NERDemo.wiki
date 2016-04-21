@@ -395,5 +395,5 @@ Then, from the top left window *Analysis Results*
  * Click with the right button on AnnotationIndex > uima.tcas.Annotation > de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity
  * Select **Show annotations: de.tudarmstadt.ukp.dkpro.core.api.ner.type.NamedEntity** from the menu
 
-The output should looks something like this: ![UIMA CVD ouptput](https://github.com/Anton87/NERDemo/tree/master/NERDemo.wiki/img/cvd.jpg)
+The output should looks something like this: [[https://github.com/Anton87/NERDemo/tree/master/NERDemo.wiki/img/cvd.jpg|alt=cvd]]
 
