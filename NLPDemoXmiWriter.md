@@ -283,7 +283,8 @@ createReaderDescription(TextReader.class,
     TextReader.PARAM_LANGUAGE, "en")
 ```
 
-The function createEngineDescription takes in input an [AnalysisComponent](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/analysis_component/AnalysisComponent.html)<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiates the AnalysisEngine runninng the code defined in the specified AnalysisComponent class.
+The function createEngineDescription takes in input an [AnalysisComponent](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/analysis_component/AnalysisComponent.html)<sup>[*](#myfootnote1)</sup> class together with a set of configuration parameters and instantiates the AnalysisEngine from the AnalysisComponent class specified. An AnalysisEngine analyzes the document text in a JCas object.
+
 The following piece of code creates an AnalysisEngine from the OpenNLPSegmenter annotator that performs tokenization and sentence boundary detection.
 ```java
 createEngineDescription(OpenNlpSegmenter.class)
@@ -294,7 +295,7 @@ The following piece of code creates an AnalysisEngine from the LanguageToolLemma
 createEngineDescription(LanguageToolLemmatizer.class)
 ````
 
-The following piece of code creates a list of AnalysisEngines from the OpenNlpNamedFinder annotator that performs named-entity recognition. The name of the model to use (e.g. person, location etc...) is passed as argument to the `PARAM_VARIANT` configuration parameter.
+The following piece of code creates a list of AnalysisEngines from the OpenNlpNamedFinder annotator that performs named-entity recognition. The name of the model to use (e.g. person, location etc...) is passed as argument to the `PARAM_VARIANT` configuration parameter. 
 
 ```java
 // instantiate the OpenNlpFinder annotator for recognizing person names
