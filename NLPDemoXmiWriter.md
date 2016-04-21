@@ -86,8 +86,7 @@ The NLPDemoXmiCas application takes in input two parameters:
 
 The data folder contains a file, *data/document.txt*, which contains the following text:
 ```
-Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov. 29.
-...
+Pierre Vinken, 61 years old, will join the board as a nonexecutive director Nov. 29...
 
 ```
 
@@ -274,9 +273,9 @@ The JCasIterable constructor takes as input a CollectionReaderDescription and li
 JCasIterable pipeline = new JCasIterable(...)
 ``` 
 
-The function createReaderDescription takes in input a [CollectionReader](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/collection/CollectionReader.html) class together with a set configuration parameters and instantiate the CollectionReader with the specified class.
+The function createReaderDescription takes in input a [CollectionReader](https://uima.apache.org/downloads/releaseDocs/2.3.0-incubating/docs/api/org/apache/uima/collection/CollectionReader.html) class together with a set configuration parameters and instantiate the CollectionReader with the specified class. A CollectionReader is used to iterate over the elements of a Collection(e.g. a document, a list of documents, etc..).
 
-The following piece of code instantiates a collectionReader which reads text from an input file. The path of the file to read is passed as argument to the configuration parameter `PARAM_SOURCE_LOCATION`. The language of the text in the file is passed as argument to the `PARAM_LANGUAGE` parameter.
+The following piece of code instantiates a collectionReader which reads the text from a document put file. The path of the file to read is passed as argument to the configuration parameter `PARAM_SOURCE_LOCATION`. The language of the text in the file is passed as argument to the `PARAM_LANGUAGE` parameter.
 
 ```java
 createReaderDescription(TextReader.class,
