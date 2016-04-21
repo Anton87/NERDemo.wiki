@@ -396,3 +396,19 @@ From the top left window *Analysis Results*:
 
 The output should looks something like this: [[https://raw.githubusercontent.com/Anton87/NERDemo/master/img/cvd.jpg|alt=cvd]]
 
+
+## Importing the project into Eclipse
+
+### Maven
+
+If you use Eclipse please install the M2E plugin. Go to Help > Install new software... and search for m2e.  
+
+
+### Importing the project into Eclipse
+
+- Open Eclipse
+- Click on File -> Import -> Maven -> Existing Maven Projects 
+- Select the NERDemo project folder and click on Finish
+
+
+The code in this tutorial was partly based on a the code located at: [https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java](https://github.com/dkpro/dkpro-core-tutorial/blob/master/h_da-tutorial/h_da-tutorial-dkpro/src/main/java/de/tudarmstadt/ukp/tutorial/dkpro/PipelineFullyMixed.java)
