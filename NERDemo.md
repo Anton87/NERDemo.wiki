@@ -315,7 +315,7 @@ The output file should look something like this:
 
 Modify the code in the `ChunkerDemo.java` and `ChunkerConllWriter.java` source files to print the chunk annotations to the output file.
 
-**Hint:** we marked with `/** Your code goes here! */` the part of code you need to modify.
+**Hint:** we marked with `/** Your code goes here! */` the parts of code you need to modify.
 You have to replace the ellipsis `...` with the right code.
 
 After that, compile and package the project into a JAR:
@@ -352,8 +352,6 @@ The output file should look something like this:
 17	29           29           CD  O        I-NP
 18	.            .            .   O        O
 ```
-
-
  
 
 ## Importing the project into Eclipse
@@ -369,5 +367,6 @@ If you use Eclipse please install the M2E plugin. Go to Help > Install new softw
 - Click on File -> Import -> Maven -> Existing Maven Projects 
 - Select the NERDemo project folder and click on Finish
 
+***
 
 This tutorial was partly  based on a similar dkpro tutorial located at: [https://dkpro.github.io/dkpro-core/pages/java-intro/](https://dkpro.github.io/dkpro-core/pages/java-intro/)
